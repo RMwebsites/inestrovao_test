@@ -28,3 +28,11 @@ White canvas, one accent, soft radii (10/16/24/pill), the single Airbnb shadow t
 - Scroll: fade + 28px rise once; groups cascade at 90ms; gentle parallax ≤ 8%; scroll-lit words where marked.
 - Hover: image zoom ≤ 1.05, ≤ 4px lift, underline draws.
 - No bounce, no spin, no scroll-jacking. Fully disabled under `prefers-reduced-motion` (add `?motion` to the URL to preview anyway). The page is complete if GSAP fails to load.
+
+
+## v3 (dez 2026) — current
+- **Palette:** Deep teal #04221F · acid lime #C8F031 · white. No beige, cream or pastel backgrounds.
+- **Typography:** Archivo Expanded 800–900 (race-poster) + Archivo.
+- **Slogan policy:** only the client's own words from Instagram. None → name + profession; her own bio words "Nutrition lover · Cycling addict" shown as-is.
+- Section titles are plain labels (Áreas, Como funciona, Horário & morada) — no invented taglines.
+- Motion unchanged: calm GSAP reveals, no bounce/spin, off under reduced motion (`?motion` to preview).
