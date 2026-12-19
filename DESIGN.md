@@ -1,0 +1,30 @@
+---
+name: Inês Trovão — Nutricionista — design system
+based_on: Airbnb DESIGN.md (https://getdesign.md/airbnb/design-md)
+colors:
+  primary: #2A8C82 (teal — CTAs, accents)
+  primary-active: #1F6E66
+  peach: #E8A27C (route markers, warmth)
+  mint: #DDF1EC
+  ink: #1F2D2B
+  muted: #5E6F6C
+  canvas: #FFFFFF
+  soft: #F5F8F7
+typography: Plus Jakarta Sans 400–700 (Airbnb Cereal substitute: geometric, friendly, modest weights)
+---
+
+## Concept
+**O percurso** — the visit is a route with three stages; a dotted route line draws itself on scroll behind the stage cards. Location tabs (Lisboa/Setúbal/Sintra) swap the photo. Cycling as the personal thread.
+
+## Kept from Airbnb
+White canvas, one accent, soft radii (10/16/24/pill), the single Airbnb shadow tier, photo-first service cards with floating white badges, pill tabs.
+
+## Changed
+- Palette taken from the client's own brand/Instagram, accent checked for WCAG AA with white text.
+- Font substitutes chosen for the client's tone (open-source, Google Fonts).
+
+## Motion (shared `motion.js`, GSAP 3 + ScrollTrigger)
+- Load: headline lines rise from a mask (1.05s, power3.out, 90ms stagger); hero photo un-clips from the bottom while settling 1.16→1; intro items fade up 22px.
+- Scroll: fade + 28px rise once; groups cascade at 90ms; gentle parallax ≤ 8%; scroll-lit words where marked.
+- Hover: image zoom ≤ 1.05, ≤ 4px lift, underline draws.
+- No bounce, no spin, no scroll-jacking. Fully disabled under `prefers-reduced-motion` (add `?motion` to the URL to preview anyway). The page is complete if GSAP fails to load.
