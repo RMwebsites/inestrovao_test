@@ -42,3 +42,9 @@ White canvas, one accent, soft radii (10/16/24/pill), the single Airbnb shadow t
 - Typography, layout and slogan policy unchanged from v3.
 - **SEO (googleopt):** canonical, Open Graph complete, JSON-LD (only confirmed facts), `sitemap.xml`, `robots.txt`, width/height on every image. `noindex` is ON while the client hasn't approved the prototype — remove it at launch.
 - **60fps:** no backdrop blur on sticky/fixed bars; motion.js v6 (rAF nav, diffed word reveal, force3D, scrub .4 parallax, layers released after reveals).
+
+## v5 (22 dez 2026)
+Current design. One clean stylesheet replaces the layered v1 to v4 CSS; same palette (deep teal #04221F, teal #0B6E63, mint #A4CEC4) and Archivo Expanded.
+- Hero: full-bleed photo of a cyclist on a climb. "Como funciona" is the profile of that climb with three points above their columns. The city names are the tabs.
+- Signature motion: the climb is uncovered left to right, once. Nothing else moves beyond a short fade.
+- "Online" removed until the client confirms online consultations.
