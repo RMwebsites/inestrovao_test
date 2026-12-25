@@ -48,3 +48,6 @@ Current design. One clean stylesheet replaces the layered v1 to v4 CSS; same pal
 - Hero: full-bleed photo of a cyclist on a climb. "Como funciona" is the profile of that climb with three points above their columns. The city names are the tabs.
 - Signature motion: the climb is uncovered left to right, once. Nothing else moves beyond a short fade.
 - "Online" removed until the client confirms online consultations.
+
+## Instagram match (25 Dec 2026), current
+Mint #A5CDC4 of her highlight covers and posts, light mint #B0EAD4 boxes, Bodoni Moda + Mrs Saint Delafield script + Poppins, round line icons like her highlights.
